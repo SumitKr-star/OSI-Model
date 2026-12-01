@@ -16,8 +16,25 @@ OSI have 7 layer.
 <br>
 
 # 1. Physical Layer 
+Ye actual physical medium ke through data ko electrical, optical ya radio signals mein transfer karti hai.
+<br>
 <img width="1730" height="907" alt="image" src="https://github.com/user-attachments/assets/28d129fa-41b9-4a1b-a6f2-05e31810f13f" />
 <br>
 
 # 2. Data Link
+Ye same network link par devices ke beech data transfer manage karti hai.
+<br>
+<img width="1709" height="929" alt="image" src="https://github.com/user-attachments/assets/9de8e7ae-6442-44ad-a6e0-5ab6fcd4d376" />
+<br>
+
+<img width="1706" height="919" alt="image" src="https://github.com/user-attachments/assets/6415bc11-b4a8-4a14-94c6-912706715f40" />
+<br>
+
+# 3. Network
+e layer decide karti hai ki data ko source se destination tak kis route se bhejna hai.
+<br>
+<img width="1705" height="925" alt="image" src="https://github.com/user-attachments/assets/71615d32-df72-4dce-8338-f16dd7ef7764" />
+<br>
+
+## Difference b/w MAC address vs IP Address.
 
