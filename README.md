@@ -13,3 +13,5 @@ OSI have 7 layer.
 <br>
 
 <img width="1709" height="927" alt="image" src="https://github.com/user-attachments/assets/ec4652a6-fa54-4a55-a19e-f8d59b5ac731" />
+
+# 1. Physical Layer 
