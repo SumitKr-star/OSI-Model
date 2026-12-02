@@ -33,7 +33,7 @@ Ye same network link par devices ke beech data transfer manage karti hai.
 <br>
 
 # 3. Network
-e layer decide karti hai ki data ko source se destination tak kis route se bhejna hai.
+Ye layer decide karti hai ki data ko source se destination tak kis route se bhejna hai.
 <br>
 
 <img width="1705" height="925" alt="image" src="https://github.com/user-attachments/assets/71615d32-df72-4dce-8338-f16dd7ef7764" />
