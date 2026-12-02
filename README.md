@@ -1,14 +1,15 @@
 # OSI-Model
 OSI Model is a reference model that explains how data is transferred from one computer to another over a network. <br>
 OSI have 7 layer.
-
-1.Physical &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Cables, signals and bits) <br>
-2.Data Link &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp; (MAC address and framing) <br>
-3.Network &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (IP address and routing) <br>
-4.Transport &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (End-to-end delivery) <br>
-5.Session  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Session management) <br>
-6.Presentation &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (Translation, encryption, compression) <br>
-7.Application &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (User services) <br>
+| OSI Layer | Function |
+|---|---|
+| 7. Application | Provides network services to users. |
+| 6. Presentation | Handles data translation, encryption, and compression. |
+| 5. Session | Manages communication sessions between devices. |
+| 4. Transport | Provides end-to-end data delivery. |
+| 3. Network | Handles IP addressing and routing. |
+| 2. Data Link | Handles MAC addressing and data framing. |
+| 1. Physical | Handles cables, signals, and transmission of bits. |
 
 <br>
 
