@@ -41,4 +41,10 @@ Ye layer decide karti hai ki data ko source se destination tak kis route se bhej
 <br>
 
 ## Difference b/w MAC address vs IP Address.
+<br>
+
+## 4. Transport
+<br>
+<img width="1759" height="935" alt="image" src="https://github.com/user-attachments/assets/6e4933c8-a0a8-48cc-bd0c-bf7141e33ddc" />
+
 
