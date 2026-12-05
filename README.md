@@ -44,7 +44,16 @@ Ye layer decide karti hai ki data ko source se destination tak kis route se bhej
 <br>
 
 ## 4. Transport
+It provides end-to-end data delivery and flow control. <br>
+Ye layer ensure karti hai ki data properly destination tak pahunche.
 <br>
+
 <img width="1759" height="935" alt="image" src="https://github.com/user-attachments/assets/6e4933c8-a0a8-48cc-bd0c-bf7141e33ddc" />
+<br>
+
+Two important protocols: <br>
+- TCP: Reliable data delivery.<br>
+- UDP: Faster communication, but delivery guarantee nahi hoti.
+
 
 
