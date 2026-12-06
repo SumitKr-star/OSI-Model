@@ -40,7 +40,7 @@ Ye layer decide karti hai ki data ko source se destination tak kis route se bhej
 <img width="1705" height="925" alt="image" src="https://github.com/user-attachments/assets/71615d32-df72-4dce-8338-f16dd7ef7764" />
 <br>
 
-## Difference b/w MAC address vs IP Address.
+## Difference b/w MAC address vs IP Address
 <br>
 
 ## 4. Transport
@@ -52,7 +52,7 @@ Ye layer ensure karti hai ki data properly destination tak pahunche.
 <br>
 
 Two important protocols: <br>
-- TCP: Reliable data delivery.<br>
+- TCP: Reliable data delivery.  <br>
 - UDP: Faster communication, but delivery guarantee nahi hoti.
 
 
