@@ -58,6 +58,4 @@ Two important protocols: <br>
 
 # 5. Session.
 # 6. Presentation.
-# 7.
-
-
+# 7. Application. 
