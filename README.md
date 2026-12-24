@@ -34,6 +34,7 @@ Ye same network link par devices ke beech data transfer manage karti hai.
 <br>
 
 # 3. Network
+The Network Layer is responsible for logical addressing and routing packets from source to destination across different networks.
 Ye layer decide karti hai ki data ko source se destination tak kis route se bhejna hai.
 <br>
 
@@ -56,6 +57,29 @@ Two important protocols: <br>
 - UDP: Faster communication, but delivery guarantee nahi hoti. 
 <br>
 
-# 5. Session.
-# 6. Presentation.
-# 7. Application. 
+# 5. Session
+The Session Layer establishes, manages and terminates communication sessions between applications.
+<br>
+
+<img width="1247" height="640" alt="image" src="https://github.com/user-attachments/assets/bf36964b-2d98-45f6-b754-1fab23edc33a" />
+
+# 6. Presentation
+The Presentation Layer is responsible for data translation, encryption, decryption and compression.
+<br>
+
+<img width="1463" height="803" alt="image" src="https://github.com/user-attachments/assets/4d5ea473-5a83-429f-ad88-e39ef6696a03" />
+<br>
+  
+# 7. Application.
+The Application Layer provides network services directly to end-user applications.
+<br>
+
+<img width="1477" height="793" alt="image" src="https://github.com/user-attachments/assets/e6c26c91-59b7-455c-9c17-1f37394d2e4d" />
+<br>
+
+Examples of protocols:
+- HTTP
+- FTP
+- SMTP
+- DNS
+
