@@ -75,7 +75,7 @@ Important protocols:
 - IPv6
 <br>
 
-## Difference b/w MAC address vs IP Address
+## Difference b/w MAC address vs IP Address 
 <br>
 
 # 2. Data Link Layer
