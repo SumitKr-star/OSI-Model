@@ -17,6 +17,8 @@ OSI have 7 layer.
 <br>
 
 # 1. Physical Layer 
+The Physical Layer is responsible for transmitting raw bits over a physical communication medium.
+Ye OSI model ki lowest layer hai. Iska kaam 0 aur 1 ko physical medium ke through transmit karna hai.
 Ye actual physical medium ke through data ko electrical, optical ya radio signals mein transfer karti hai.
 <br>
 
@@ -24,7 +26,8 @@ Ye actual physical medium ke through data ko electrical, optical ya radio signal
 <br>
 
 # 2. Data Link
-Ye same network link par devices ke beech data transfer manage karti hai.
+The Data Link Layer provides node-to-node delivery and is responsible for framing, physical addressing and error detection.
+Ye layer directly connected devices ke beech data transfer karne mein help karti hai.
 <br>
 
 <img width="1709" height="929" alt="image" src="https://github.com/user-attachments/assets/9de8e7ae-6442-44ad-a6e0-5ab6fcd4d376" />
